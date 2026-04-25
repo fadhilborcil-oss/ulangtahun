@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masuk ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="assets/bgg.mp4" type="video/mp4">
+</video>
+<div class="center-box">
+    <h2>💌TANGGAL LAHIR 💌</h2>
+    <input type="password" id="password" placeholder="Masa iya gk tau...">
+    <button onclick="checkPassword()">Masuk</button>
+    <p id="error"></p>
+</div>
+
+<script>
+function checkPassword() {
+    let pass = document.getElementById("password").value;
+    if(pass === "260405") {
+        window.location.href = "home.html";
+    } else {
+        document.getElementById("error").innerText = "Password salah 😢";
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Kamu ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="page-penutup">
+
+<!-- Background Foto -->
+<div class="bg-image"></div>
+
+<!-- Musik -->
+<audio id="bg-music" autoplay loop>
+    <source src="assets/lagu.mp3" type="audio/mp3">
+</audio>
+
+<div class="container">
+
+    <!-- Judul tetap tengah -->
+    <h1 class="fade slow">Terakhir...</h1>
+
+    <!-- Typing (justify) -->
+    <p id="typing" class="fade"></p>
+
+    <!-- Klimaks tetap tengah -->
+    <h2 class="final-text fade delay">
+        Aku memilih kamu...
+    </h2>
+
+    <h2 class="final-text fade delay2">
+        hari ini, besok...
+    </h2>
+
+    <h1 class="ultimate fade delay3">
+        dan selamanya ❤️
+    </h1>
+
+    <button onclick="love()" class="fade delay4">
+        Peluk Aku 🤍
+    </button>
+
+</div>
+
+<div class="hearts"></div>
+
+<script src="script.js"></script>
+
+<script>
+const music = document.getElementById("bg-music");
+music.volume = 0.4;
+
+document.addEventListener("click", function () {
+    music.play();
+}, { once: true });
+</script>
+
+</body>
+</html>
